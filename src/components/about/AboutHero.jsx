@@ -17,7 +17,7 @@ export default function AboutHero() {
         >
           <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 sm:px-5 py-2 sm:py-2.5">
             <Building2 className="w-4 h-4 text-secondary" />
-            <span className="font-semibold text-sm text-white">About Ounuo Machinery</span>
+            <span className="font-semibold text-sm text-white">About Oyang India</span>
           </div>
 
           <h1 className="mt-6 sm:mt-8 text-4xl sm:text-5xl lg:text-7xl font-extrabold leading-[1.1] lg:leading-[1.05] text-white">
@@ -33,9 +33,9 @@ export default function AboutHero() {
           </h1>
 
           <p className="mt-6 sm:mt-8 text-base sm:text-lg leading-7 sm:leading-8 text-white/70 max-w-lg">
-            Since 2006, OYANG / Ounuo Machinery has engineered the equipment
-            behind the world's transition to eco-friendly packaging —
-            from paper bags to nonwoven bags, flexible pouches and
+            Oyang India Private Limited is the India branch of OYANG Group,
+            which has engineered eco-friendly packaging machinery since 2006
+            — from paper bags to nonwoven bags, flexible pouches and
             rotogravure printing.
           </p>
 

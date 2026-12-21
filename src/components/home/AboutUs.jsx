@@ -28,18 +28,19 @@ export default function AboutUs() {
             </span>
           </h3>
           <p className="text-[#52637a] text-sm sm:text-base mt-4 sm:mt-5 leading-6 sm:leading-7">
-            Founded in 2006 in Wenzhou — the manufacturing heartland of China —{" "}
-            <strong className="text-black">Zhejiang Ounuo Machinery Co., Ltd.</strong>{" "}
-            has grown into a trusted producer of packaging and printing
-            machinery under the OUNUO, OYANG and ALLWELL brands. We specialize
-            in eco-friendly equipment that helps the world replace plastic with
-            sustainable alternatives.
+            Based in New Delhi,{" "}
+            <strong className="text-black">Oyang India Private Limited</strong>{" "}
+            is the India branch of OYANG Group, a trusted producer of packaging
+            and printing machinery since 2006. We supply bag making, nonwoven
+            bag making and rotogravure printing machines, and offer complete
+            solutions that help businesses replace plastic with sustainable
+            alternatives.
           </p>
           <p className="text-[#52637a] text-sm sm:text-base mt-4 sm:mt-5 leading-6 sm:leading-7">
-            We invested <strong className="text-black">$30 million USD</strong>{" "}
+            OYANG Group invested <strong className="text-black">$30 million USD</strong>{" "}
             in a high-standard, high-precision digital manufacturing center
             equipped with Mazak, Okuma and Schaudt machinery, achieving
-            complete independent production of our core components. Our
+            complete independent production of its core components. OYANG
             machines run in production lines from family-owned bag factories to
             multinational packaging plants worldwide.
           </p>
@@ -50,11 +51,11 @@ export default function AboutUs() {
             </li>
             <li className="flex gap-3 items-start">
               <CheckCircle className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
-              <span className="text-sm sm:text-base">Chinese National High-Tech Enterprise, CE, IAF & CNAS certified</span>
+              <span className="text-sm sm:text-base">High-Tech Enterprise, CE, IAF & CNAS certified group</span>
             </li>
             <li className="flex gap-3 items-start">
               <CheckCircle className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
-              <span className="text-sm sm:text-base">80+ bilingual after-sales engineers, with overseas offices in India & Russia</span>
+              <span className="text-sm sm:text-base">80+ bilingual after-sales engineers across the Group, with a local office in New Delhi</span>
             </li>
             <li className="flex gap-3 items-start">
               <CheckCircle className="w-5 h-5 text-secondary shrink-0 mt-0.5" />

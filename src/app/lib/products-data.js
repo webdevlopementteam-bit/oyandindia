@@ -121,7 +121,7 @@ export const categories = [
 
         ],
         whyOyang: [
-          { title: "MAZAK & OKUMA CNC", desc: "The only packaging machine maker in China to invest $30M in world-class CNC machining — micron-level precision on every wall panel and flange." },
+          { title: "MAZAK & OKUMA CNC", desc: "OYANG Group has invested $30M in world-class CNC machining — micron-level precision on every wall panel and flange." },
           { title: "Full Servo Control", desc: "Independent servo axes on all critical motions. ±0.5mm positional accuracy. Bag size changeover via touchscreen — no manual tools." },
           { title: "Integral Cast Iron Frame", desc: "One-piece integral casting for core structural components — no weld joints, no long-term frame deformation over 10+ years." },
         ],

@@ -16,7 +16,7 @@ export default function QuoteSection() {
       </p>
 
       <p className="mt-5 sm:mt-6 text-xs sm:text-sm font-semibold text-slate-500">
-        — OYANG / Ounuo Machinery, Global Team
+        — OYANG Group, Global Team
       </p>
     </section>
   );

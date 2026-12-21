@@ -23,7 +23,7 @@ export default function OurStory() {
         <div className="relative">
           <Image
             src="/images/oyangfactory.webp"
-            alt="Ounuo factory building"
+            alt="OYANG Group factory building"
             width={700}
             height={420}
             className="rounded-2xl object-cover w-full h-[260px] sm:h-[350px] lg:h-[450px] shadow-lg"
@@ -31,7 +31,7 @@ export default function OurStory() {
           <div className="relative -mt-10 sm:-mt-16 ml-0 lg:ml-10 mr-6 sm:mr-10">
             <Image
               src="/images/about/worker.jpg"
-              alt="Ounuo engineering team"
+              alt="OYANG engineering team"
               width={700}
               height={340}
               className="rounded-2xl object-cover w-full h-[230px] sm:h-[300px] lg:h-[400px] shadow-2xl border-4 border-white"
@@ -43,7 +43,7 @@ export default function OurStory() {
         <div>
           <div className="inline-flex items-center gap-2 rounded-full bg-secondary/10 px-4 py-2">
             <LayoutDashboard className="w-4 h-4 text-secondary" />
-            <span className="font-semibold text-secondary text-sm">The Ounuo Story</span>
+            <span className="font-semibold text-secondary text-sm">The Oyang India Story</span>
           </div>
 
           <h2 className="mt-5 text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight text-[#0f172a]">
@@ -54,10 +54,12 @@ export default function OurStory() {
           </h2>
 
           <p className="mt-4 text-sm sm:text-base text-slate-600 leading-7 sm:leading-8">
-            Since 2006, in Wenzhou, Zhejiang, Ounuo has focused on providing
-            sustainable packaging solutions — growing into a full-chain
-            manufacturer covering nonwoven bag, paper bag, flexible pouch,
-            printing and post-press converting machinery for 80+ countries.
+            Based in New Delhi, Oyang India Private Limited is the India
+            branch of OYANG Group, offering complete solutions for
+            eco-friendly product making. Since 2006, the Group has grown into
+            a full-chain manufacturer covering nonwoven bag, paper bag,
+            flexible pouch, printing and post-press converting machinery for
+            80+ countries.
           </p>
 
           <blockquote className="mt-6 border-l-4 border-secondary pl-4 sm:pl-5 italic font-semibold text-sm sm:text-base text-slate-800">
@@ -67,17 +69,17 @@ export default function OurStory() {
           </blockquote>
 
           <p className="mt-6 text-sm sm:text-base text-slate-600 leading-7 sm:leading-8">
-            Our product line grew to include the{" "}
+            The Group's product line grew to include the{" "}
             <strong className="text-slate-900">Paper Bag Making Machine</strong>,
             built on a team of{" "}
             <strong className="text-slate-900">
               200+ engineers averaging 30+ years of experience
             </strong>{" "}
-            paired with our in-house R&D team's innovation. We invested{" "}
+            paired with its in-house R&D team's innovation. OYANG Group invested{" "}
             <strong className="text-slate-900">$30 million USD</strong> in a
             high-precision digital manufacturing center equipped with Mazak,
             Okuma and Schaudt machinery, achieving complete independent
-            production of our core components.
+            production of its core components.
           </p>
 
           <div className="grid grid-cols-2 gap-4 sm:gap-5 mt-3">
@@ -97,8 +99,9 @@ export default function OurStory() {
           </div>
 
           <p className="mt-3 text-sm sm:text-base text-slate-600 leading-7 sm:leading-8">
-            We are still driven by that founding belief: every eco-friendly
-            machine we ship is a step toward reducing the world's reliance on
+            In India, under the guidance of our CEO, Mr. Rakesh, we put
+            creating value for customers first. Every eco-friendly
+            machine we supply is a step toward reducing the world's reliance on
             single-use plastic — for a better us, and a better world.
           </p>
         </div>

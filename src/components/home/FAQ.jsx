@@ -6,12 +6,12 @@ const faqs = [
   {
     question: "Are you a manufacturer or a trading company?",
     answer:
-      "We have been a professional machinery manufacturer in the packaging and printing industry for over 20 years, operating from a facility spanning 130,000 m² with more than 700 employees.",
+      "Oyang India Private Limited is the India branch of OYANG Group, a professional packaging and printing machinery manufacturer for over 20 years, with a facility spanning 130,000 m² and more than 700 employees.",
   },
   {
-    question: "Where is your factory located? May I visit?",
+    question: "Where are you located? May I visit?",
     answer:
-      "You're very welcome! Our factory is located in Wenzhou City, Zhejiang Province, China.",
+      "You're very welcome! Our India office is at Plot No. 14 & 15, DLF Industrial Area, Moti Nagar, New Delhi – 110015. The machines are manufactured at OYANG Group's overseas facility.",
   },
   {
     question: "What information do I need to provide to get a quote?",

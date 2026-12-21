@@ -14,10 +14,10 @@ export default function CTA() {
 
             <div className="min-w-0">
               <p className="text-xs font-bold tracking-wider text-slate-500 uppercase">
-                Call / WhatsApp Sales
+                Call Sales
               </p>
               <p className="text-base sm:text-lg font-extrabold text-slate-900">
-                +86 150 5893 3503
+                +91 80475 47003
               </p>
             </div>
           </div>
@@ -44,10 +44,10 @@ export default function CTA() {
 
             <div className="min-w-0">
               <p className="text-xs font-bold tracking-wider text-slate-500 uppercase">
-                Visit Factory
+                Visit Our Office
               </p>
               <p className="text-base sm:text-lg font-extrabold text-slate-900">
-                Pingyang County, Wenzhou, China
+                Moti Nagar, New Delhi, India
               </p>
             </div>
           </div>

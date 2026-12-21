@@ -5,21 +5,21 @@ import { Clock, Globe, Mail, MapPin, PhoneCall } from "lucide-react";
 const infoCards = [
   {
     icon: MapPin,
-    label: "GLOBAL HEADQUARTERS",
+    label: "INDIA OFFICE",
     value:
-      "No.1 Wanchuan Avenue, Binhai New Industrial Estate, Pingyang County, Wenzhou City, Zhejiang, China 325800",
+      "Kh. No. 2845/917, 2846/917, Ground Floor, Pvt A 6, Plot No. 14 & 15, DLF Industrial Area, Moti Nagar, New Delhi – 110015, India",
   },
-  { icon: PhoneCall, label: "HQ PHONE", value: "0086-0577-63708880" },
+  { icon: PhoneCall, label: "PHONE", value: "+91 80475 47003" },
   {
     icon: PhoneCall,
-    label: "SALES HOTLINE / WHATSAPP",
-    value: "+86 150 5893 3503",
+    label: "DELHI OFFICE",
+    value: "+91 99995 79975",
   },
-  { icon: Mail, label: "EMAIL", value: "inquiry@oyang-group.com" },
+  { icon: Mail, label: "EMAIL", value: "info@oyangindia.com" },
   {
     icon: Clock,
     label: "BUSINESS HOURS",
-    value: "Mon–Sat · 09:00–18:00 (GMT+8)",
+    value: "Mon–Sat · 09:00–18:00 (IST)",
   },
 ];
 
@@ -50,9 +50,9 @@ const regionalContacts = [
 ];
 
 export const metadata = {
-  title: "Contact Us | Ounuo Machinery — Get a Custom Quote",
+  title: "Contact Us | Oyang India — Get a Custom Quote",
   description:
-    "Get in touch with Ounuo Machinery's engineering team for a custom quote on paper bag, nonwoven, pouch and rotogravure printing machinery. We respond within 24 hours.",
+    "Get in touch with Oyang India's engineering team for a custom quote on paper bag, nonwoven, pouch and rotogravure printing machinery. We respond within 24 hours.",
   alternates: { canonical: "https://ounuo-machinery.com/contact" },
 };
 
@@ -159,8 +159,8 @@ const page = () => {
         {/* Map below */}
         <div className="mt-12 rounded-2xl overflow-hidden shadow-sm h-[280px] sm:h-[340px] lg:h-[380px]">
           <iframe
-            title="Ounuo Machinery Location"
-            src="https://www.google.com/maps?q=27.69181,120.65025&output=embed"
+            title="Oyang India Location"
+            src="https://www.google.com/maps?q=28.65714,77.14441&output=embed"
             className="w-full h-full border-0"
             loading="lazy"
           />

@@ -2,12 +2,12 @@
 import { motion } from "framer-motion";
 
 const journey = [
-  { number: "01", year: "2006", title: "Ounuo Founded", desc: "Established in Wenzhou, Zhejiang — starting OYANG Group's 20-year journey in eco-friendly packaging machinery." },
+  { number: "01", year: "2006", title: "OYANG Group Founded", desc: "The start of OYANG Group's 20-year journey in eco-friendly packaging machinery." },
   { number: "02", year: "Full-Chain", title: "Product Line Expansion", desc: "Grew from a single machine into a full-chain manufacturer — nonwoven bag, paper bag, flexible pouch, printing and post-press converting machines." },
-  { number: "03", year: "Certified", title: "ISO9001, CE, IAF & CNAS Certified", desc: "Achieved Chinese National High-Tech Enterprise status plus ISO9001, CE, IAF and CNAS certifications." },
+  { number: "03", year: "Certified", title: "ISO9001, CE, IAF & CNAS Certified", desc: "OYANG Group achieved High-Tech Enterprise status plus ISO9001, CE, IAF and CNAS certifications." },
   { number: "04", year: "$30M", title: "Precision Manufacturing Center", desc: "Invested $30M in a high-precision CNC facility with Mazak, Okuma and Schaudt equipment for full in-house component production." },
   { number: "05", year: "280+", title: "Patents & Continuous R&D", desc: "Built a $100M+ R&D program with 200+ engineers, resulting in 280+ patents and at least one new machine design launched every year." },
-  { number: "06", year: "2025-26", title: "Global Brand Expansion", desc: "Unified OUNUO, OYANG and ALLWELL under one brand promise, exhibiting at CHINAPLAS 2025 and serving 8 regions worldwide." },
+  { number: "06", year: "2025-26", title: "Global Brand Expansion", desc: "Unified OUNUO, OYANG and ALLWELL under one brand promise, serving 8 regions worldwide — with Oyang India Private Limited established in New Delhi." },
 ];
 
 export default function OurJourney() {
