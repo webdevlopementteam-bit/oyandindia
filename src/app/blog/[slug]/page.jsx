@@ -64,7 +64,7 @@ export default async function BlogPostPage({ params }) {
     description: post.metaDescription,
     image: post.coverImage,
     datePublished: post.date,
-    author: { "@type": "Organization", name: "Oyang India Private Limited" },
+    author: { "@type": "Organization", name: "Zhejiang Ounuo Machinery Co., Ltd." },
   };
 
   const faqSchema = faqBlock

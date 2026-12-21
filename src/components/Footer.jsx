@@ -63,9 +63,10 @@ const Footer = () => {
               </Link>
 
               <p className="mt-7 text-slate-300 leading-7">
-                Oyang India Private Limited, the India branch of OYANG Group,
-                brings paper bag, nonwoven bag, paper forming and printing
-                machinery to manufacturers across India.
+                Oyang India brings Zhejiang Ounuo Machinery's paper bag, nonwoven
+                bag, paper forming and printing machinery — engineered in a
+                130,000 m² facility in Wenzhou, China — to manufacturers across
+                India.
               </p>
 
               {/* Social */}

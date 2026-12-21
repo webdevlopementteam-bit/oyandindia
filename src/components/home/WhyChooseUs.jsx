@@ -4,7 +4,7 @@ const choose = [
   {
     icons: Award,
     title: "Certified Quality",
-    description: "High-Tech Enterprise status at group level, with ISO9001, CE, IAF and CNAS certifications across our product range.",
+    description: "Chinese National High-Tech Enterprise status with ISO9001, CE, IAF and CNAS certifications across our product range.",
   },
   {
     icons: Cog,
