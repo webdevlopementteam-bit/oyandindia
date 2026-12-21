@@ -142,20 +142,20 @@ const Footer = () => {
               <div className="space-y-5">
                 <div className="flex gap-3">
                   <MapPin className="text-[#FFB347] mt-1 shrink-0" size={18} />
-                  <span className="text-slate-300">New Delhi, India</span>
+                  <span className="text-slate-300">611, PP Trade Centre, Netaji Subhash Place, Pitampura, Delhi – 110034, India</span>
                 </div>
 
                 <div className="flex gap-3">
                   <Phone className="text-[#FFB347] mt-1 shrink-0" size={18} />
-                  <a href="tel:+918047547003" className="text-slate-300 hover:text-white transition-colors duration-300">
-                    +91 80475 47003
+                  <a href="tel:+919999579975" className="text-slate-300 hover:text-white transition-colors duration-300">
+                    +91-9999579975
                   </a>
                 </div>
 
                 <div className="flex gap-3">
                   <Mail className="text-[#FFB347] mt-1 shrink-0" size={18} />
-                  <a href="mailto:info@oyangindia.com" className="text-slate-300 hover:text-white transition-colors duration-300 break-all">
-                    info@oyangindia.com
+                  <a href="mailto:inquiry@oyang-group.com" className="text-slate-300 hover:text-white transition-colors duration-300 break-all">
+                    inquiry@oyang-group.com
                   </a>
                 </div>
 
